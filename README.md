@@ -3,7 +3,8 @@
 Software engineer in Manchester, UK. I build production web and mobile systems and go as
 deep as the problem needs: a Rust ledger, a C++ DLL hooking a game engine's file API, an
 AI assistant that runs on WhatsApp, motion graphics rendered from the same components as
-the app. For the last year that has meant founding and shipping a payments network.
+the app. For the last year that meant building and shipping a payments network as its
+founding engineer, which I have now handed over to a newly hired team.
 
 Most recently, [Spondula](https://spondula.com): a global payments network where your
 S-Handle is your payment identity, the payment equivalent of a username. Live in beta
@@ -24,7 +25,8 @@ second, independent reviewer before it merges.
 
 **Currently looking for my next role:** full-stack, mobile or product engineering, on a
 team that ships. Available now. Remote UK, or hybrid and on site anywhere I can reach
-from Manchester. [wael@thedigitalsandbox.co.uk](mailto:wael@thedigitalsandbox.co.uk)
+from Manchester. Pursuing an MSc in Computer Science from January 2027.
+[waelj.hajjar@hotmail.com](mailto:waelj.hajjar@hotmail.com)
 
 ---
 
@@ -47,9 +49,9 @@ the Remotion compositions, so one video engine serves every tenant with their ow
 colours and presenter overlays. Tenant-scoped data rules, a render job queue, and a
 generic reel composition fed by scene data.
 
-**DigiSkale** (private, team project): a Flutter social app on Firebase, posts, stories,
-follows and notifications. My part is the posting and profile features and the data
-rules behind them.
+**DigiSkale** (private, team project): a multi-tenant learning platform with a Flutter app
+and an Android app, on Firebase. My part is the posting and profile features and the
+data rules behind them.
 
 **[Fincore](https://github.com/The-Digital-Sandbox/Fincore.AI)**: design prototype for
 a fintech app that reads your Big Five personality profile and reframes spending
@@ -111,5 +113,6 @@ the character is the point. Radio control first, voice later.
 
 ---
 
-TypeScript · Next.js · React · Kotlin · Jetpack Compose · Swift · SwiftUI · Rust ·
-UniFFI · Firebase · Google Cloud · Playwright · GitHub Actions · Remotion · After Effects
+TypeScript · Next.js · React · Kotlin · Jetpack Compose · Swift · SwiftUI · Flutter ·
+Rust · UniFFI · Python · Node.js · Firebase · Google Cloud · Playwright · GitHub Actions ·
+Remotion · After Effects
