@@ -50,6 +50,48 @@ from Manchester. Pursuing an MSc in Computer Science from January 2027.
 
 ---
 
+### Spondula at a glance
+
+```mermaid
+flowchart TB
+    subgraph Clients
+        W[Web wallet<br/>Next.js, TypeScript]
+        I[iOS app<br/>SwiftUI]
+        A[Android app<br/>Kotlin, Compose]
+        M[Merchant integrations]
+    end
+    subgraph Core[Shared core]
+        C[Crypto core: keys and signing<br/>Rust, exposed via UniFFI]
+    end
+    subgraph Services
+        G[Payments gateway<br/>TypeScript, OpenAPI]
+        MG[Merchant gateway]
+        AD[Admin console]
+        S[Status page]
+    end
+    subgraph Data[Data and ledger]
+        L[Custom ledger chain<br/>Rust, Substrate]
+        F[Auth and app data<br/>Firebase]
+        GC[Hosting and jobs<br/>Google Cloud]
+    end
+    P[Regulated partners<br/>cards, accounts, bank transfers, identity]
+
+    I --> C
+    A --> C
+    W --> G
+    I --> G
+    A --> G
+    M --> MG --> G
+    AD --> G
+    G --> L
+    G --> F
+    G --> P
+```
+
+Nine repos, four languages, three live platforms, 1,400+ automated test files. Money is
+always integer minor units, signing has one Rust implementation shared by both apps, and
+every gateway call is idempotent so a retry never charges twice.
+
 ### Products
 
 **[Spondula](https://spondula.com)**: send to any S-Handle instead of account numbers,
