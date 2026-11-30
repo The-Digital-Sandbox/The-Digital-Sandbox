@@ -134,13 +134,4 @@ the character is the point. Radio control first, voice later.
 
 ---
 
-<details>
-<summary><b>GitHub stats</b></summary>
-<br>
-<div align="center">
-<img src="https://ghstats.dev/api/card?username=The-Digital-Sandbox&border_radius=8" alt="GitHub stats" width="49%">
-<img src="https://ghstats.dev/api/langs?username=The-Digital-Sandbox&layout=grid" alt="Top languages" width="49%">
-</div>
-</details>
-
 Also: UniFFI · Jetpack Compose · SwiftUI · Expo · Playwright · Remotion · Substrate
