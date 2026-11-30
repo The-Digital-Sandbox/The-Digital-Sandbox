@@ -10,6 +10,11 @@
 [![Spondula](https://img.shields.io/badge/Spondula-live%20on%20iOS%20%26%20Android-1F6FEB?style=flat-square)](https://spondula.com)
 <img src="https://komarev.com/ghpvc/?username=The-Digital-Sandbox&color=0A66C2&style=flat-square&label=Profile+views" alt="Profile views"/>
 
+<img src="assets/spondula-send.gif" width="230" alt="Spondula: paying a contact by S-Handle from a chat thread">&nbsp;&nbsp;&nbsp;
+<img src="assets/spondula-swap.gif" width="230" alt="Spondula: swapping 50 USD-S to GBP-S">
+
+<sub><b>Spondula</b>, live on the App Store and Google Play. Pay anyone by S-Handle from a chat, and swap currencies instantly. Recorded on staging.</sub>
+
 ### Languages
 [![Languages](https://skillicons.dev/icons?i=ts,js,rust,kotlin,swift,cpp,py)](https://skillicons.dev)
 
