@@ -96,6 +96,12 @@ per-product token gating for a storefront. Contract address, token ID and chain,
 live to the collection, with a shopper preview of what a holder and a non-holder each
 see. Vite, React, TypeScript, Tailwind v4.
 
+**[task-api](https://github.com/The-Digital-Sandbox/task-api)** and **[task-frontend](https://github.com/The-Digital-Sandbox/task-frontend)**:
+a caseworker task manager built for the HMCTS DTS developer challenge. Node, TypeScript,
+Express 5, Postgres 16 and Zod, with a GOV.UK Design System frontend. 68 API tests and green
+CI, an OpenAPI spec with a test that fails if it drifts from the routes, a status audit trail
+written by a database trigger, and 34 design decisions logged with the reasons for each.
+
 ### Agents, libraries and tooling
 
 **Thursday** (private): a personal chief of staff that answers on WhatsApp and email from
