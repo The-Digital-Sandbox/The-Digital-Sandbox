@@ -54,9 +54,7 @@ from Manchester. Pursuing an MSc in Computer Science from January 2027.
 
 ![Spondula top-level architecture](assets/spondula-architecture.svg)
 
-Nine repos, four languages, three live platforms, 1,400+ automated test files. Money is
-always integer minor units, signing has one Rust implementation shared by both apps, and
-every gateway call is idempotent so a retry never charges twice.
+Happy to walk through any part of it, or the code behind it, in an interview.
 
 ### Products
 
