@@ -16,10 +16,10 @@
 <sub><b>Spondula</b>, live on the App Store and Google Play. Pay anyone by S-Handle from a chat, and swap currencies instantly. Recorded on staging.</sub>
 
 ### Languages
-[![Languages](https://skillicons.dev/icons?i=ts,js,rust,kotlin,swift,cpp,py)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=ts,js,rust,kotlin,swift,cs,cpp,py)](https://skillicons.dev)
 
 ### Frameworks, platforms and tools
-[![Stack](https://skillicons.dev/icons?i=react,nextjs,nodejs,flutter,tailwind,vite,firebase,gcp,githubactions,git,androidstudio,ae,figma,linux&perline=14)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=react,nextjs,nodejs,flutter,tailwind,vite,firebase,gcp,dotnet,githubactions,git,androidstudio,ae,figma,linux&perline=15)](https://skillicons.dev)
 
 </div>
 
@@ -69,6 +69,16 @@ network are free. Nine repos: the web wallet, the gateway, the admin console, a 
 gateway, the status page, an article studio, the iOS app, the Android app and the ledger.
 Plus a motion kit in Remotion whose compositions are prop-driven templates, so a corridor
 teaser is rendered from data rather than re-edited.
+
+**[remittance-tracker](https://github.com/The-Digital-Sandbox/remittance-tracker)** (open source, in progress):
+what it really costs to send money home, starting with the UK to Lebanon. Most transfer
+services show a fee but not how much they keep on the exchange rate, so a "no fee" transfer
+can be the most expensive option. True cost follows the World Bank's definition, the fee
+plus the exchange-rate margin, so results compare directly with their Remittance Prices
+Worldwide data, last updated in August 2025. GBP to USD and GBP to LBP are tracked as
+separate corridors, because many families in Lebanon receive dollars. C#, .NET 10, ASP.NET
+Core minimal APIs and xUnit, with every design decision logged. Sample prices for now;
+live rates, a database and a public page are next.
 
 **[The Digital Sandbox](https://thedigitalsandbox.co.uk)**: my app and web studio. I design
 and build apps and websites for fintech and other regulated businesses, working directly
