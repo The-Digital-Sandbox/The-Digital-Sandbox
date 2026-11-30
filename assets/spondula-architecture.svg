@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7F93BD"/></marker></defs>
+<rect width="1200" height="800" rx="18" fill="#FFFFFF"/>
+<rect width="1200" height="104" rx="18" fill="#0B1B3F"/><rect y="86" width="1200" height="18" fill="#0B1B3F"/>
+<text x="40" y="46" fill="#7FA8FF" font-size="13" font-weight="700" letter-spacing="2.5">SPONDULA · TOP-LEVEL ARCHITECTURE</text>
+<text x="40" y="80" fill="#FFFFFF" font-size="24" font-weight="700">Cross-border payments, one engineer</text>
+<rect x="1006" y="34" width="144" height="40" rx="8" fill="#16295A"/>
+<text x="1018" y="60" fill="#FFFFFF" font-size="16" font-weight="700">1,400+<tspan fill="#9FB2DD" font-size="12" font-weight="500" dx="6">test files</tspan></text>
+<rect x="869" y="34" width="127" height="40" rx="8" fill="#16295A"/>
+<text x="881" y="60" fill="#FFFFFF" font-size="16" font-weight="700">3<tspan fill="#9FB2DD" font-size="12" font-weight="500" dx="6">live platforms</tspan></text>
+<rect x="767" y="34" width="92" height="40" rx="8" fill="#16295A"/>
+<text x="779" y="60" fill="#FFFFFF" font-size="16" font-weight="700">4<tspan fill="#9FB2DD" font-size="12" font-weight="500" dx="6">languages</tspan></text>
+<rect x="693" y="34" width="64" height="40" rx="8" fill="#16295A"/>
+<text x="705" y="60" fill="#FFFFFF" font-size="16" font-weight="700">9<tspan fill="#9FB2DD" font-size="12" font-weight="500" dx="6">repos</tspan></text>
+<rect x="24" y="124" width="1152" height="106" rx="12" fill="#F3F6FC"/>
+<text x="44" y="182.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">CLIENTS</text>
+<rect x="190" y="146" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="306.0" y="178.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Web wallet</text>
+<text x="306.0" y="198.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Next.js · React · TypeScript</text>
+<rect x="438" y="146" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="554.0" y="178.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">iOS app</text>
+<text x="554.0" y="198.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Swift · SwiftUI</text>
+<rect x="686" y="146" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="802.0" y="178.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Android app</text>
+<text x="802.0" y="198.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Kotlin · Jetpack Compose</text>
+<rect x="934" y="146" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="1050.0" y="178.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Merchant systems</text>
+<text x="1050.0" y="198.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Integrate via API</text>
+<rect x="24" y="246" width="1152" height="90" rx="12" fill="#F3F6FC"/>
+<text x="44" y="288.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">SHARED</text>
+<text x="44" y="304.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">CORE</text>
+<rect x="438" y="262" width="480" height="62" rx="10" fill="#FFFFFF" stroke="#2F6BFF" stroke-width="2"/>
+<text x="678.0" y="290.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Rust crypto core</text>
+<text x="678.0" y="310.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Keys and signing written once, shared with both apps via UniFFI</text>
+<rect x="24" y="352" width="1152" height="106" rx="12" fill="#F3F6FC"/>
+<text x="44" y="410.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">SERVICES</text>
+<rect x="190" y="374" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#2F6BFF" stroke-width="2"/>
+<text x="306.0" y="406.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Payments gateway</text>
+<text x="306.0" y="426.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">API-first · OpenAPI contract</text>
+<rect x="438" y="374" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="554.0" y="406.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Merchant gateway</text>
+<text x="554.0" y="426.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Payments for businesses</text>
+<rect x="686" y="374" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="802.0" y="406.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Admin console</text>
+<text x="802.0" y="426.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Operations and compliance</text>
+<rect x="934" y="374" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="1050.0" y="406.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Status page</text>
+<text x="1050.0" y="426.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Independent uptime</text>
+<rect x="24" y="474" width="1152" height="106" rx="12" fill="#F3F6FC"/>
+<text x="44" y="516.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">DATA</text>
+<text x="44" y="532.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">AND</text>
+<text x="44" y="548.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">LEDGER</text>
+<rect x="190" y="496" width="316" height="70" rx="10" fill="#FFFFFF" stroke="#2F6BFF" stroke-width="2"/>
+<text x="348.0" y="528.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Spondula chain</text>
+<text x="348.0" y="548.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Own ledger · Rust on Substrate</text>
+<rect x="520" y="496" width="316" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="678.0" y="528.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Firebase</text>
+<text x="678.0" y="548.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Auth and app data</text>
+<rect x="850" y="496" width="316" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="1008.0" y="528.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Google Cloud</text>
+<text x="1008.0" y="548.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Hosting and scheduled jobs</text>
+<rect x="24" y="596" width="1152" height="106" rx="12" fill="#F3F6FC"/>
+<text x="44" y="646.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">REGULATED</text>
+<text x="44" y="662.0" fill="#5B6B8C" font-size="11" font-weight="700" letter-spacing="1.8">PARTNERS</text>
+<rect x="190" y="618" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="306.0" y="650.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Card payments</text>
+<text x="306.0" y="670.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Top-ups</text>
+<rect x="438" y="618" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="554.0" y="650.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Multi-currency accounts</text>
+<text x="554.0" y="670.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Hold and convert</text>
+<rect x="686" y="618" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="802.0" y="650.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Bank transfers</text>
+<text x="802.0" y="670.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Pay-ins and payouts</text>
+<rect x="934" y="618" width="232" height="70" rx="10" fill="#FFFFFF" stroke="#B8C6E3" stroke-width="1.2"/>
+<text x="1050.0" y="650.0" text-anchor="middle" fill="#0B1B3F" font-size="16" font-weight="700">Identity checks</text>
+<text x="1050.0" y="670.0" text-anchor="middle" fill="#5B6B8C" font-size="12.5">Customer verification</text>
+<line x1="554" y1="216" x2="610" y2="260" stroke="#7F93BD" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="802" y1="216" x2="746" y2="260" stroke="#7F93BD" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="306" y1="216" x2="306" y2="372" stroke="#7F93BD" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="1050" y1="216" x2="1050" y2="300" stroke="#7F93BD" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 1050 300 L 1050 330 L 554 330 L 554 372" fill="none" stroke="#7F93BD" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="306" y1="444" x2="306" y2="494" stroke="#7F93BD" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="380" y1="444" x2="640" y2="494" stroke="#7F93BD" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M 230 444 L 230 470 L 172 470 L 172 600 L 230 600 L 230 616" fill="none" stroke="#7F93BD" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+<text x="40" y="748" fill="#0B1B3F" font-size="14">Every app talks to the payments gateway, which moves funds through regulated partners and records every balance on Spondula's own ledger.</text>
+<text x="40" y="774" fill="#5B6B8C" font-size="12.5">Integer minor units for money · one shared crypto implementation · idempotent, retry-safe requests · isolated staging and production</text>
+</svg>
