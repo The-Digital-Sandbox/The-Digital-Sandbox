@@ -1,4 +1,24 @@
-## Wael El Hajjar
+<div align="center">
+
+# Wael El Hajjar
+
+**Full-stack and mobile engineer · Manchester, UK**
+
+[![Email](https://img.shields.io/badge/Email-waelj.hajjar%40hotmail.com-0A66C2?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:waelj.hajjar@hotmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wael%20El%20Hajjar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/the-digital-sandbox)
+[![Portfolio](https://img.shields.io/badge/Portfolio-waelelhajjar.dev-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://waelelhajjar.dev)
+[![Spondula](https://img.shields.io/badge/Spondula-live%20on%20iOS%20%26%20Android-1F6FEB?style=flat-square)](https://spondula.com)
+<img src="https://komarev.com/ghpvc/?username=The-Digital-Sandbox&color=0A66C2&style=flat-square&label=Profile+views" alt="Profile views"/>
+
+### Languages
+[![Languages](https://skillicons.dev/icons?i=ts,js,rust,kotlin,swift,cpp,py)](https://skillicons.dev)
+
+### Frameworks, platforms and tools
+[![Stack](https://skillicons.dev/icons?i=react,nextjs,nodejs,flutter,tailwind,vite,firebase,gcp,githubactions,git,androidstudio,ae,figma,linux&perline=14)](https://skillicons.dev)
+
+</div>
+
+---
 
 Software engineer in Manchester, UK. I build production web and mobile systems and go as
 deep as the problem needs: a Rust ledger, a C++ DLL hooking a game engine's file API, an
@@ -113,6 +133,13 @@ the character is the point. Radio control first, voice later.
 
 ---
 
-TypeScript · Next.js · React · Kotlin · Jetpack Compose · Swift · SwiftUI · Flutter ·
-Rust · UniFFI · Python · Node.js · Firebase · Google Cloud · Playwright · GitHub Actions ·
-Remotion · After Effects
+<details>
+<summary><b>GitHub stats</b></summary>
+<br>
+<div align="center">
+<img src="https://ghstats.dev/api/card?username=The-Digital-Sandbox&border_radius=8" alt="GitHub stats" width="49%">
+<img src="https://ghstats.dev/api/langs?username=The-Digital-Sandbox&layout=grid" alt="Top languages" width="49%">
+</div>
+</details>
+
+Also: UniFFI · Jetpack Compose · SwiftUI · Expo · Playwright · Remotion · Substrate
