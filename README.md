@@ -59,10 +59,11 @@ gateway, the status page, an article studio, the iOS app, the Android app and th
 Plus a motion kit in Remotion whose compositions are prop-driven templates, so a corridor
 teaser is rendered from data rather than re-edited.
 
-**The Digital Sandbox** (private, live at [thedigitalsandbox.co.uk](https://thedigitalsandbox.co.uk)):
-a customer-messaging platform for small businesses. Embeddable chat widget, campaigns
-and flows, Meta integrations for Facebook, Instagram and WhatsApp, and a React Native
-companion app. Next.js, deployed on Google Cloud.
+**[The Digital Sandbox](https://thedigitalsandbox.co.uk)**: my app and web studio. I design
+and build apps and websites for fintech and other regulated businesses, working directly
+with founders: a free scoping call with mockups, a paid MVP to prove the idea, then the
+full build. Recent work includes Spondula, Fincore and C4Cu, a copper investment platform
+with live LME pricing, KYC and Stripe payments.
 
 **Autotube** (private): a multi-tenant short-video generator. Brand configuration drives
 the Remotion compositions, so one video engine serves every tenant with their own fonts,
